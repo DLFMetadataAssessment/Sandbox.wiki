@@ -42,3 +42,8 @@ Regrets:
 
 * Glossary page? Sarah could do it; Kate will take the About page, and will fold in text for the proposed "Why?" section so we don't need a separate entry.
 * Contributors page: the whole list of people who subscribe to the mailing list. Question: a lot of people on the mailing list who are not active and some who are very active. Same weight for both? Suggestions: listing anyone who has been on a meeting call in the past year, or a multi-level list of who contributed to what project during the year.
+
+## Deadlines:
+* Framework: 9/25
+* Clearinghouse: 10/3
+* Sandbox: 10/5
