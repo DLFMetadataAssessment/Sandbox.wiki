@@ -20,7 +20,7 @@ Documentation
 * [Add Jekyll metadata for Sandbox theme info to docs](https://github.com/DLFMetadataAssessment/Sandbox/issues/32)
 * [Comment code where needed](https://github.com/DLFMetadataAssessment/Sandbox/issues/44)
 * [Document site structure + theme proposal](https://github.com/DLFMetadataAssessment/Sandbox/issues/35)
-* [Document site structure + theme proposal](https://github.com/DLFMetadataAssessment/Sandbox/issues/39)
+* [Proposal: Move some documentation from ReadMe.md into the wiki](https://github.com/DLFMetadataAssessment/Sandbox/issues/39)
 
 [Framework Repository](https://github.com/DLFMetadataAssessment/Framework)
 
