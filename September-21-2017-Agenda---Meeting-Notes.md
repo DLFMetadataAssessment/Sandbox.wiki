@@ -1,7 +1,7 @@
 [Project Plan](https://github.com/DLFMetadataAssessment/Sandbox/projects)
 
-## # Sandbox
-### ## What needs to be done:
+## Sandbox
+### What needs to be done:
 Content/text to be added
 * [Create Contact/Get Involved Entry](https://github.com/DLFMetadataAssessment/Sandbox/issues/41)
 * [Create top level Contributors page and populate with content](https://github.com/DLFMetadataAssessment/Sandbox/issues/36)
