@@ -4,6 +4,7 @@
 ### What needs to be done:
 Content/text to be added
 * [Create Contact/Get Involved Entry](https://github.com/DLFMetadataAssessment/Sandbox/issues/41)
+** x
 * [Create top level Contributors page and populate with content](https://github.com/DLFMetadataAssessment/Sandbox/issues/36)
 * [Create entries for parts of re-orged Sandbox](https://github.com/DLFMetadataAssessment/Sandbox/issues/30)
 
