@@ -25,3 +25,9 @@ Documentation
 [Framework Repository](https://github.com/DLFMetadataAssessment/Framework)
 
 [Tools Repository](https://github.com/DLFMetadataAssessment/Tools)
+
+## Notes
+Present: Kate
+
+Regrets:
+
