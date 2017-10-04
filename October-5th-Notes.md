@@ -1,6 +1,6 @@
 ## Sandbox
 ### To be done as soon as possible (some may be mostly done already)
-* [Applying Styling, Structural, etc. Changes Across Site Repos](https://github.com/DLFMetadataAssessment/Sandbox/issues/27)
+* [Applying Styling, Structural, etc. Changes Across Site Repos](https://github.com/DLFMetadataAssessment/Sandbox/issues/27) (aka style check)
 * [Redo nav to original production generation based off entries](https://github.com/DLFMetadataAssessment/Sandbox/issues/33) 
 * [Child Pages / Project Repo Deployment](https://github.com/DLFMetadataAssessment/Sandbox/issues/20)
 * [create / import repository for the Clearinghouse](https://github.com/DLFMetadataAssessment/Sandbox/issues/22)
