@@ -6,10 +6,10 @@
 * [create / import repository for the Clearinghouse](https://github.com/DLFMetadataAssessment/Sandbox/issues/22)
 
 ### To be done later or when ready
-* [Create entries for parts of re-orged Sandbox](https://github.com/DLFMetadataAssessment/Sandbox/issues/30) (Only Glossary remains)
 * Minor updates for content that's not yet ready to go up (slides for Tools section, link to Metadata Analysis repository)
 
 ### To be done when time allows (post DLF Forum?)
+* [Create entries for parts of re-orged Sandbox](https://github.com/DLFMetadataAssessment/Sandbox/issues/30) (Only Glossary remains)
 * [Add Jekyll metadata for Sandbox theme info to docs](https://github.com/DLFMetadataAssessment/Sandbox/issues/32)
 * [Comment code where needed](https://github.com/DLFMetadataAssessment/Sandbox/issues/44)
 * [Document site structure + theme proposal](https://github.com/DLFMetadataAssessment/Sandbox/issues/35)
