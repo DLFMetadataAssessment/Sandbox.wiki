@@ -5,3 +5,4 @@ DLF AIG Metadata Working Group Website Redo Meetings / Working Sessions Agendas 
 - [August 24th Agenda](https://github.com/DLFMetadataAssessment/Sandbox/wiki/8.24.2017-Agenda)
 - [September 7th Agenda](https://github.com/DLFMetadataAssessment/Sandbox/wiki/9.7.2017-Agenda)
 - [September 21st Notes](https://github.com/DLFMetadataAssessment/Sandbox/wiki/September-21-2017-Agenda---Meeting-Notes)
+- [October 5th Notes](https://github.com/DLFMetadataAssessment/Sandbox/wiki/October-5th-Notes)
