@@ -18,6 +18,6 @@
 * MIT license
 
 ## Notes
-Present: Kate
+Present: Kate, Sara, Bill, Anna
 
 Regrets: Scott
