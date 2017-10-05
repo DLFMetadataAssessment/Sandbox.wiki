@@ -15,3 +15,8 @@
 * [Document site structure + theme proposal](https://github.com/DLFMetadataAssessment/Sandbox/issues/35)
 * [Proposal: Move some documentation from ReadMe.md into the wiki](https://github.com/DLFMetadataAssessment/Sandbox/issues/39)
 * [configure / specify base URL in sandbox jekyll _config.yml](https://github.com/DLFMetadataAssessment/Sandbox/issues/28)
+
+## Notes
+Present: Kate
+
+Regrets: Scott
