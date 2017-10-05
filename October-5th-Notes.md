@@ -18,7 +18,7 @@
 * [Document site structure + theme proposal](https://github.com/DLFMetadataAssessment/Sandbox/issues/35)
 * [Proposal: Move some documentation from ReadMe.md into the wiki](https://github.com/DLFMetadataAssessment/Sandbox/issues/39)
 * [configure / specify base URL in sandbox jekyll _config.yml](https://github.com/DLFMetadataAssessment/Sandbox/issues/28)
-* MIT license - may cause confusion (originated due to theme's license. We'll need to discuss the license post forum.)
+* MIT license
 
 ## Notes
 * [Redo nav to original production generation based off entries](https://github.com/DLFMetadataAssessment/Sandbox/issues/33) 
