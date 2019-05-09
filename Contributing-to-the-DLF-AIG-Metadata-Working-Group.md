@@ -7,18 +7,17 @@ If you would like to request a change be made to the site or if you would like t
 
 ## Making a change to the site
 
-**Branch Names**
+**Forking the repository**
+To make a change directly to the site, you will first need to fork the repository. To do so, you will need to be signed into your Github account and then click on the Fork icon, which you will find in the top right section of your screen, above the tabs used for navigating through the repository.
 
+For more information, see [Github's documentation on forking a repository.](https://help.github.com/en/articles/fork-a-repo)
+
+**Branch Names**
 Once an issue is raised in our GitHub repository, we create a branch with a name based on the issue number it is addressing, i.e. 'issue#1'. The pull request generated to fix Issue 1 is then the merging of that branch into the **master** branch, which feeds into the Github.io website.
 
-You can see and comment on a list of [outstanding issues](https://github.com/DLFMetadataAssessment/DLFMetadataAssessment.github.io/issues).
-
-The examples and walk through of GitHub and Jekyll below uses "issue#3" as a subject. That's the branch name used in the commit message.
-
-**Forking the repository**
+You can see and comment on a list of [outstanding issues](https://github.com/DLFMetadataAssessment/Sandbox/issues).
 
 **Pull Requests**
-
 Once you have committed your changes to your branch for a particular issue, submit a pull request to have your changes reviewed. It will be merged by another member of the group. We request that nobody merges their own pull requests.
 
 If your pull request sits for a while, you can submit an email to the [Google Group](https://groups.google.com/forum/#!forum/dlf-aig-metadata-assessment-working-group) asking for it to be reviewed.
@@ -30,7 +29,7 @@ If your pull request sits for a while, you can submit an email to the [Google Gr
 You'll need:
 
 1. Git
-2. Ruby version between 2.0 and 2.2
+2. Ruby 2.4.0 or above
 3. Rubygems
 4. Bundler
 5. Jekyll
