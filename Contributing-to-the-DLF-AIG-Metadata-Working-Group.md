@@ -1,11 +1,11 @@
 If you'd like to make a change directly to the site and haven't worked with Github Pages before, please see our page on Getting Started with Github Pages first. 
 
-## Submit a suggestion
+## Requesting or suggesting a change
+If you would like to request a change be made to the site or if you would like to suggest a change, there are two ways to do so:
+1. If you have a Github account, [please create a new issue.](https://github.com/DLFMetadataAssessment/DLFMetadataAssessment.github.io/issues) 
+2. If you do not have a Github account, you can use [this Google form](https://forms.gle/wman6FpaVbJD9N2X8) to request that a change be made.
 
-
-## Making a change directly to the site
-
-**Creating an issue**
+## Making a change to the site
 
 **Branch Names**
 
